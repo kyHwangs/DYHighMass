@@ -8,6 +8,14 @@ import uuid as uuid
 
 import SingleHistEngine as SHE
 
+import PlotContainer
+import PlotContainer_CP
+import PlotMerger
+import Unfolding
+import SplitJet
+import GetSystematic
+import PlotRecoGen
+
 # import plotterEngine_MUMU as PE
 # import EraMerger as EM
 # import Plotter as PL
@@ -19,24 +27,36 @@ parser.add_argument(
     help=' : input root file'
 )
 
+parser.add_argument(
+    '--era',
+    default = "2018",
+    help=' : era'
+)
+
 args = parser.parse_args()
 
 def main(args):
 
-    # pc = PlotContainter(file_name = args.input)
+    # pc = PlotContainer_CP.PlotContainer(file_name = args.input)
     # pc.Store()
 
-    pm = PlotMerger(file_name = "MUMU_all.root")
-    pm.Store()
+    # pc = PlotContainer.PlotContainer(file_name = args.input, era = args.era)
+    # pc.Store()
 
-    # fe = FakeEstimation(file_name = "MUMU_all_Merged.root")
-    # fe.Store()
+    # pm = PlotMerger.PlotMerger(file_name =  args.input)
+    # pm.Store()
 
-    # uf = Unfolding(file_name = "MUMU_all_Merged_FakeEstimation.root")
+    # uf = Unfolding.Unfolding(file_name = args.input)
     # uf.Store()
 
-    # syst = GetSystematic(file_name = "MUMU_all_Merged_unfolded.root")
-    # syst.Store()
+    # sj = SplitJet.SplitJet(file_name = args.input)
+    # sj.Store()
+
+    syst = GetSystematic.GetSystematic(file_name = args.input)
+    syst.Store()
+
+    prg = PlotRecoGen.PlotRecoGen(file_name = args.input)
+    prg.Store()
 
     # plotter = Plotter(file_name = "MUMU_all_Merged_systematic.root")
     # plotter.Store()
@@ -44,6 +64,7 @@ def main(args):
 
 
 if __name__ == "__main__" :
+
     ROOT.TH1.AddDirectory(False)
     ROOT.TH1.SetDefaultSumw2()
     ROOT.TDirectory.AddDirectory(0);

@@ -561,7 +561,7 @@ int main(int argc, char* argv[]) {
   if( !(fs::exists(fBaseDirFS)) ) fs::create_directory(fBaseDirFS);
 
   if (fChannelTemp == "MUMU") {
-    std::string fBaseEOS = "/pnfs/knu.ac.kr/data/cms/store/user/khwang/CMS/HighMassDY/" + fBaseDir;
+    std::string fBaseEOS = "/xrd/store/user/khwang/HighMassDY/" + fBaseDir;
     fs::path fBaseEOSFS(fBaseEOS.data());
     if( !(fs::exists(fBaseEOSFS)) ) fs::create_directory(fBaseEOSFS);
   }
@@ -621,6 +621,7 @@ transfer_input_files = )" + fWorkspaceStr + R"(/envset.sh, \
                        )" + fWorkspaceStr + R"(/install/bin
 
 JobBatchName          = )" + fBaseDir + R"(
+accounting_group = group_cms
 
 output                = log/$(era)_$(sample)_$(id).out
 error                 = log/$(era)_$(sample)_$(id).err
@@ -743,7 +744,7 @@ eval "$@"
         int nList = fConfig[fEraVec[i]][fSampleMap[k]]["nList"].as<int>();
         for (int l = 0; l < nList; l++) {
 
-          if (fChannelTemp == "MUMU") fJobList += R"(../../Config/)" + fChannel + fSuffix + R"(/UL)" + fEraVec[i] + R"(.yml )" + fEraVec[i] + R"( )" + fSampleMap[k] + R"( )" + std::to_string(l + 1) + R"( /pnfs/knu.ac.kr/data/cms/store/user/khwang/CMS/HighMassDY/)" + fBaseDir + "\n";
+          if (fChannelTemp == "MUMU") fJobList += R"(../../Config/)" + fChannel + fSuffix + R"(/UL)" + fEraVec[i] + R"(.yml )" + fEraVec[i] + R"( )" + fSampleMap[k] + R"( )" + std::to_string(l + 1) + R"( /xrd/store/user/khwang/HighMassDY/)" + fBaseDir + "\n";
           else fJobList += R"(../../config/)" + fChannel + fSuffix + R"(/UL)" + fEraVec[i] + R"(.yml )" + fEraVec[i] + R"( )" + fSampleMap[k] + R"( )" + std::to_string(l + 1) + "\n";
         }
       }

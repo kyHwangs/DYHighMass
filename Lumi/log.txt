@@ -1,0 +1,56 @@
+source /cvmfs/cms-bril.cern.ch/cms-lumi-pog/brilws-docker/brilws-env
+brilcalc lumi --normtag ... -i golden.json -u /fb --begin <첫 run> --end <마지막 run>
+
+/afs/cern.ch/cms/CAF/CMSCOMM/COMM_DQM/certification/Collisions16/13TeV/Legacy_2016/Cert_271036-284044_13TeV_Legacy2016_Collisions16_JSON.txt
+/afs/cern.ch/cms/CAF/CMSCOMM/COMM_DQM/certification/Collisions17/13TeV/Legacy_2017/Cert_294927-306462_13TeV_UL2017_Collisions17_GoldenJSON.txt
+/afs/cern.ch/cms/CAF/CMSCOMM/COMM_DQM/certification/Collisions18/13TeV/Legacy_2018/Cert_314472-325175_13TeV_Legacy2018_Collisions18_JSON.txt
+
+refLumi = {
+    "2016_preVFP": 19.50,
+    "2016_postVFP": 16.81,
+    "2017": 42.07,
+    "2018": 59.56,
+    "merged": 137.94
+}
+
+
+# 2018
+brilcalc lumi --normtag /cvmfs/cms-bril.cern.ch/cms-lumi-pog/Normtags/normtag_PHYSICS.json -i /afs/cern.ch/cms/CAF/CMSCOMM/COMM_DQM/certification/Collisions18/13TeV/Legacy_2018/Cert_314472-325175_13TeV_Legacy2018_Collisions18_JSON.txt -u /fb 
++-------+------+--------+--------+-------------------+------------------+
+| nfill | nrun | nls    | ncms   | totdelivered(/fb) | totrecorded(/fb) |
++-------+------+--------+--------+-------------------+------------------+
+| 196   | 478  | 234527 | 234125 | 62.040897354      | 59.561262519     |
++-------+------+--------+--------+-------------------+------------------+
+
+# 2017
+brilcalc lumi --normtag /cvmfs/cms-bril.cern.ch/cms-lumi-pog/Normtags/normtag_PHYSICS.json -i /afs/cern.ch/cms/CAF/CMSCOMM/COMM_DQM/certification/Collisions17/13TeV/Legacy_2017/Cert_294927-306462_13TeV_UL2017_Collisions17_GoldenJSON.txt -u /fb 
++-------+------+--------+--------+-------------------+------------------+
+| nfill | nrun | nls    | ncms   | totdelivered(/fb) | totrecorded(/fb) |
++-------+------+--------+--------+-------------------+------------------+
+| 175   | 457  | 206287 | 205294 | 44.694928264      | 42.068228660     |
++-------+------+--------+--------+-------------------+------------------+
+
+# 2016
+brilcalc lumi --normtag /cvmfs/cms-bril.cern.ch/cms-lumi-pog/Normtags/normtag_PHYSICS.json -i /afs/cern.ch/cms/CAF/CMSCOMM/COMM_DQM/certification/Collisions16/13TeV/Legacy_2016/Cert_271036-284044_13TeV_Legacy2016_Collisions16_JSON.txt -u /fb 
+brilcalc lumi --normtag /cvmfs/cms-bril.cern.ch/cms-lumi-pog/Normtags/normtag_PHYSICS.json -i Cert_2016.txt -u /fb 
++-------+------+--------+--------+-------------------+------------------+
+| nfill | nrun | nls    | ncms   | totdelivered(/fb) | totrecorded(/fb) |
++-------+------+--------+--------+-------------------+------------------+
+| 144   | 393  | 234231 | 233406 | 38.184814445      | 36.313753344     |
++-------+------+--------+--------+-------------------+------------------+
+
+
+brilcalc lumi --normtag /cvmfs/cms-bril.cern.ch/cms-lumi-pog/Normtags/normtag_PHYSICS.json -i Cert_2016_preVFP.txt -u /fb 
++-------+------+--------+--------+-------------------+------------------+
+| nfill | nrun | nls    | ncms   | totdelivered(/fb) | totrecorded(/fb) |
++-------+------+--------+--------+-------------------+------------------+
+| 79    | 230  | 140904 | 140386 | 20.560945431      | 19.501601622     |
++-------+------+--------+--------+-------------------+------------------+
+
+brilcalc lumi --normtag /cvmfs/cms-bril.cern.ch/cms-lumi-pog/Normtags/normtag_PHYSICS.json -i Cert_2016_postVFP.txt -u /fb 
++-------+------+-------+-------+-------------------+------------------+
+| nfill | nrun | nls   | ncms  | totdelivered(/fb) | totrecorded(/fb) |
++-------+------+-------+-------+-------------------+------------------+
+| 66    | 163  | 93327 | 93020 | 17.623869013      | 16.812151722     |
++-------+------+-------+-------+-------------------+------------------+
+
