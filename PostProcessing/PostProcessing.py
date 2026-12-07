@@ -15,6 +15,7 @@ import Unfolding
 import SplitJet
 import GetSystematic
 import PlotRecoGen
+import PlotUnfolded
 
 # import plotterEngine_MUMU as PE
 # import EraMerger as EM
@@ -52,14 +53,14 @@ def main(args):
     # sj = SplitJet.SplitJet(file_name = args.input)
     # sj.Store()
 
-    syst = GetSystematic.GetSystematic(file_name = args.input)
-    syst.Store()
+    # syst = GetSystematic.GetSystematic(file_name = args.input)
+    # syst.Store()
 
-    prg = PlotRecoGen.PlotRecoGen(file_name = args.input)
-    prg.Store()
+    # prg = PlotRecoGen.PlotRecoGen(file_name = args.input)
+    # prg.Store()
 
-    # plotter = Plotter(file_name = "MUMU_all_Merged_systematic.root")
-    # plotter.Store()
+    pu = PlotUnfolded.PlotUnfolded(file_name = args.input)
+    pu.Store()
 
 
 

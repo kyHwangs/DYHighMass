@@ -466,6 +466,12 @@ class GetSystematic():
 
             vCanvas_Double = SHE.GetSingleCanvas(vCase)
 
+            vCase["yRangeMode"] = "all"
+            vCase["yLog"] = True
+            vCase["outputPath"] = f"./plots/Total_{tJetStr}_log.pdf"
+
+            vCanvas_Double = SHE.GetSingleCanvas(vCase)
+
             tDir.cd()
             totalUnc.Write(f"h_Uncertainty_{tJetStr}")
 

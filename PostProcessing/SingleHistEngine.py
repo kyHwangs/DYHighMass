@@ -56,6 +56,8 @@ def MakingUpperPadYRange(hDict, xMin, xMax, logy = False):
                 continue
             
             binContent = hist.GetBinContent(bin)
+            if logy and binContent <= 0:
+                continue
             if yMin is None or binContent < yMin:
                 yMin = binContent
             if yMax is None or binContent > yMax:
@@ -65,9 +67,9 @@ def MakingUpperPadYRange(hDict, xMin, xMax, logy = False):
         raise ValueError(f"No histogram bins found in x range [{xMin}, {xMax}]")
 
     if logy:
-        if yMin <= 0 : yMin = 1e-3
-        else: yMin = yMin * 0.1
-        yMax = yMax * 10
+        if yMin is None or yMin <= 0 : yMin = 1e-3
+        else: yMin = yMin * 0.3
+        yMax = yMax * 2
     else:
         if yMin <= 0 : yMin = 0
         else: yMin = yMin * 0.9

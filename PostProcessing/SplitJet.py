@@ -243,5 +243,27 @@ class SplitJet():
 
 
         self.file_input.Close()
+
+
+
+        self.file_input = ROOT.TFile(self.file_name.replace(".root", "_v2_Merged.root"), "READ")
+
+        tGenHist = self.Read("DY_Gen/Nominal/h_dimuonMassGen")
+
+        tHistList = self.SplitJet(tGenHist, "Nominal", 1)
+
+        tDir = self.GetDir(self.file_output, "DY_Gen")
+        tDirJ0 = self.GetDir(tDir, "nJet0")
+        tDirJ1 = self.GetDir(tDir, "nJet1")
+        tDirJ2 = self.GetDir(tDir, "nJet2")
+
+        tDirJ0.cd()
+        tHistList[0].Write(f"h_dimuonMassGen")
+        tDirJ1.cd()
+        tHistList[1].Write(f"h_dimuonMassGen")
+        tDirJ2.cd()
+        tHistList[2].Write(f"h_dimuonMassGen")
+
+
         self.file_output.Close()
     
