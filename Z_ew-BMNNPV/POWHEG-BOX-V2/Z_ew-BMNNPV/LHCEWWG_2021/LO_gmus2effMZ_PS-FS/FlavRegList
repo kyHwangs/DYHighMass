@@ -1,0 +1,90 @@
+ b~  b    ==> (mu-) mu+  gam     | mult=  1
+ b~  b    ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ b~  b    ==>  mu- (mu+) gam     | mult=  1
+ b~  b    ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+(b~  b  ) ==>  mu-  mu+  gam     | mult=  1
+ b~  b    ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ c~  c    ==> (mu-) mu+  gam     | mult=  1
+ c~  c    ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ c~  c    ==>  mu- (mu+) gam     | mult=  1
+ c~  c    ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+(c~  c  ) ==>  mu-  mu+  gam     | mult=  1
+ c~  c    ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ s~  s    ==> (mu-) mu+  gam     | mult=  1
+ s~  s    ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ s~  s    ==>  mu- (mu+) gam     | mult=  1
+ s~  s    ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+(s~  s  ) ==>  mu-  mu+  gam     | mult=  1
+ s~  s    ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ u~  u    ==> (mu-) mu+  gam     | mult=  1
+ u~  u    ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ u~  u    ==>  mu- (mu+) gam     | mult=  1
+ u~  u    ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+(u~  u  ) ==>  mu-  mu+  gam     | mult=  1
+ u~  u    ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ d~  d    ==> (mu-) mu+  gam     | mult=  1
+ d~  d    ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ d~  d    ==>  mu- (mu+) gam     | mult=  1
+ d~  d    ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+(d~  d  ) ==>  mu-  mu+  gam     | mult=  1
+ d~  d    ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ d   d~   ==> (mu-) mu+  gam     | mult=  1
+ d   d~   ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ d   d~   ==>  mu- (mu+) gam     | mult=  1
+ d   d~   ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+(d   d~ ) ==>  mu-  mu+  gam     | mult=  1
+ d   d~   ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ u   u~   ==> (mu-) mu+  gam     | mult=  1
+ u   u~   ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ u   u~   ==>  mu- (mu+) gam     | mult=  1
+ u   u~   ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+(u   u~ ) ==>  mu-  mu+  gam     | mult=  1
+ u   u~   ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ s   s~   ==> (mu-) mu+  gam     | mult=  1
+ s   s~   ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ s   s~   ==>  mu- (mu+) gam     | mult=  1
+ s   s~   ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+(s   s~ ) ==>  mu-  mu+  gam     | mult=  1
+ s   s~   ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ c   c~   ==> (mu-) mu+  gam     | mult=  1
+ c   c~   ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ c   c~   ==>  mu- (mu+) gam     | mult=  1
+ c   c~   ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+(c   c~ ) ==>  mu-  mu+  gam     | mult=  1
+ c   c~   ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ b   b~   ==> (mu-) mu+  gam     | mult=  1
+ b   b~   ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+ b   b~   ==>  mu- (mu+) gam     | mult=  1
+ b   b~   ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5
+(b   b~ ) ==>  mu-  mu+  gam     | mult=  1
+ b   b~   ==>  mu-  mu+     | uborn, mult=  1
+   3  5   4  5   0  5

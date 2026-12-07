@@ -1,0 +1,22 @@
+c -*- Fortran -*-
+      call pwhg_io_write(iun, 'SVN status Begin')
+      call pwhg_io_write(iun,
+     1'/home/fulvio/mauro/debug_ub_wj/pwg2022/POWHEG-BOX-'//
+     1'V2/check_hm')
+      call pwhg_io_write(iun,
+     1'no svn repository found')
+      call pwhg_io_write(iun,
+     1'/home/fulvio/mauro/debug_ub_wj/pwg2022/POWHEG-BOX-'//
+     1'V2')
+      call pwhg_io_write(iun,
+     1'URL: svn://powhegbox.mib.infn.it/trunk/POWHEG-BOX-'//
+     1'V2')
+      call pwhg_io_write(iun,
+     1'Rev.3983')
+      call pwhg_io_write(iun,
+     1'Warning: not a clean version:')
+      call pwhg_io_write(iun,
+     1'?       Born.f')
+      call pwhg_io_write(iun,
+     1'?       Born_phsp.f')
+      call pwhg_io_write(iun, 'SVN status End')

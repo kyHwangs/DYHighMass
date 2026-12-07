@@ -1,0 +1,94 @@
+!Single vector boson production parameters
+vdecaymode 13      !(1:electronic decay, 2: muonic decay, 3: tauonic decay) 
+
+numevts 0    ! number of events to be generated
+ih1   1           ! hadron 1 (1 for protons, -1 for antiprotons)
+ih2   1           ! hadron 2 (1 for protons, -1 for antiprotons)
+ndns1 131         ! pdf set for hadron 1 (mlm numbering)
+ndns2 131         ! pdf set for hadron 2 (mlm numbering)
+ebeam1 6500d0    ! energy of beam 1
+ebeam2 6500d0    ! energy of beam 2
+! To be set only if using LHA pdfs
+lhans1  324900     ! NNPDF3.1 with LUXQED pdf set for hadron 1 (LHA numbering) !303400 3.1 no QED
+lhans2  324900     ! NNPDF3.1 with LUXQED pdf set for hadron 2 (LHA numbering) !303400 3.1 no QED
+! To be set only if using different pdf sets for the two incoming hadrons
+! QCDLambda5  0.25 ! for not equal pdf sets 
+
+! Parameters to allow or not the use of stored data
+use-old-grid    1 ! if 1 use old grid if file pwggrids.dat is present (<> 1 regenerate)
+use-old-ubound  1 ! if 1 use norm of upper bounding function stored in pwgubound.dat, if present; <> 1 regenerate
+
+ncall1 10000!000000  ! number of calls for initializing the integration grid
+itmx1   1     ! number of iterations for initializing the integration grid
+ncall2 10000!000000     ! number of calls for computing the integral and finding upper bound
+itmx2   1    ! number of iterations for initializing the integration grid
+foldcsi   1    ! number of folds on csi integration
+foldy     1    ! number of folds on  y  integration
+foldphi   1    ! number of folds on phi integration
+nubound 0 ! number of bbarra calls to setup norm of upper bounding function
+icsimax  1     ! <= 100, number of csi subdivision when computing the upper bounds
+iymax    1     ! <= 100, number of y subdivision when computing the upper bounds
+xupbound 2d0   ! increase upper bound for radiation generation
+
+! OPTIONAL PARAMETERS
+
+
+testplots  1      ! (default 0, do not) do NLO and PWHG distributions
+
+manyseeds  1       ! Used to perform multiple runs with different random
+                   ! seeds in the same directory.
+                   ! If set to 1, the program asks for an integer j;
+                   ! The file pwgseeds.dat at line j is read, and the
+                   ! integer at line j is used to initialize the random
+                   ! sequence for the generation of the event.
+                   ! The event file is called pwgevents-'j'.lhe
+
+parallelstage 1
+xgriditeration 1
+
+mass_low  40
+mass_high 200
+
+scheme 4     ! (default 1) 1->alpha(mz) scheme, 0->alpha(0) scheme
+
+
+
+
+runningscale 1
+
+btlscalereal 1
+btlscalect 1
+
+bornzerodamp 0
+
+no_strong 1
+#no_ew 1
+
+
+#QED-only 1
+bornonly 1
+LOevents 1
+weak-only 1
+ 
+
+
+
+
+ew_ho 1
+ 
+ 
+includer3qcd   1d0
+includer3qcdew 1d0
+includer3ew    1d0
+   
+   
+mq_only_phot 1
+ 
+a2a0-for-QED-only 1
+ 
+constant-dda-scale 1d0
+azinscheme4 1d0
+ 
+ 
+#realdrefff 1d0
+ 
